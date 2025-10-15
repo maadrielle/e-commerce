@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja - Petshop Patas & Pelos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <h1 class="logo">Petshop Patas & Pelos</h1>
+            <nav class="menu-principal">
+                <ul>
+                    <li><a href="live.html">Início</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li>
+                        <a class="carrinhoMenu" href="#" id="btn-consultaCarrinho">
+                            Carrinho
+                            <span id="contador-carrinho" class="contador-carrinho">0</span>
+                        </a>
+                    </li>
+
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <div class="text-center">
+            <h1>Nossos Produtos em Destaque</h1>
+            <p class="subtitulo">Qualidade e carinho em cada item para o seu pet.</p>
+        </div>
+
+        <section id="grid-produtos" class="grid-produtos">
+        </section>
+
+
+        <section class="form-section">
+            <!--<h2>Faça uma Sugestão</h2>
+            <p>Não achou o que precisava? Preencha o formulário falando um pouco sobre o produto para continuarmos melhorando sempre.</p>
+            <form id="form-encomenda" novalidate>
+                <div class="form-group">
+
+                    <label for="seu-nome">Seu Nome:</label>
+                    <input type="text" id="seu-nome">
+                    <small class="mensagem-erro" id="msg-erro-nome"></small>
+                </div>
+                <div class="img"></div>
+                <div class="form-group">
+                    <label for="produtos-interesse">Produtos de Interesse:</label>
+                    <textarea id="produtos-interesse" rows="4"
+                        placeholder="Ex: Ração Super Premium, Brinquedo Kong"></textarea>
+                    <small class="mensagem-erro" id="msg-erro-produtos"></small>
+                </div>
+                
+                <button type="submit" class="botao" id="enviarSugestao">Enviar</button>-->
+            </form>
+        </section>
+    </main>
+    <dialog id="feedback-dialog">
+        <div class="dialog-cabecalho">
+            <h2 id="dialog-titulo">Carrinho</h2>
+            <button id="btn-fechar" class="btn-fechar">&times;</button>
+        </div>
+        <div class="dialog-corpo">
+            <p id="dialog-mensagem"></p>
+        </div>
+    </dialog>
+    <script src="index.js"></script>
+</body>
+
+</html>
